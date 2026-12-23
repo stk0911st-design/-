@@ -83,3 +83,4 @@
 
 ## Windows の Claude から引き継いだルール（2026-12-23）
 - 資料・保存・Backlog・メール・Slack・ホームページの作業ルールは `notes/windows-memo-rules.md` にある。作業の前に読む。
+- Slack 300番台（営業）の名前の決まりと新旧の対応表は `notes/slack-300-rename.md` にある（2026-12-23 代表が決定）。
