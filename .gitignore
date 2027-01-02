@@ -4,3 +4,7 @@ mail-preview.html
 
 # 社内配布物（社内情報を含むためコミットしない）
 社長通達_*.pdf
+
+# 案件メモ（物件情報を含むためコミットしない。テンプレートのみ管理）
+notes/projects/*
+!notes/projects/_template.md
